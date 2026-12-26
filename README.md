@@ -3,7 +3,8 @@
 **Author:** Leonardo Arzeno ([ORCID 0009-0006-0536-4673](https://orcid.org/0009-0006-0536-4673))  
 **Date:** December 25, 2026 (`v1.0.0`)  
 **MSC 2020:** `Primary 11N36, 11N37; Secondary 11K65, 11L05, 15B52`  
-**Repository:** https://github.com/LeonardoArzeno/rough-expander-mixing-antithetic-sieve
+**Repository:** https://github.com/LeonardoArzeno/rough-expander-mixing-antithetic-sieve  
+**Zenodo DOI:** [10.5281/zenodo.25643585](https://doi.org/10.5281/zenodo.25643585) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25643585.svg)](https://doi.org/10.5281/zenodo.25643585)
 
 ## Overview
 
