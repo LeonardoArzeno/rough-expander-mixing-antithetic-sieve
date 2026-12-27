@@ -1,10 +1,10 @@
 # Rough Expander Mixing via Injective Sieve Absorption, Antithetic Precision Calculus, Perfect-Square Commutative Cycles, and F_3-Elimination for n(n+h)
 
 **Author:** Leonardo Arzeno ([ORCID 0009-0006-0536-4673](https://orcid.org/0009-0006-0536-4673))  
-**Date:** December 25, 2026 (`v1.0.0`)  
+**Date:** December 25, 2026 (`v1.0.1`)  
 **MSC 2020:** `Primary 11N36, 11N37; Secondary 11K65, 11L05, 15B52`    
 **Repository:** https://github.com/LeonardoArzeno/rough-expander-mixing-antithetic-sieve  
-**Zenodo DOI:** [10.5281/zenodo.25643585](https://doi.org/10.5281/zenodo.25643585) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25643585.svg)](https://doi.org/10.5281/zenodo.25643585)
+**Zenodo DOI:** [10.5281/zenodo.25700345](https://doi.org/10.5281/zenodo.25700345) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25700345.svg)](https://doi.org/10.5281/zenodo.25700345)
 
 ## Overview
 
@@ -18,8 +18,8 @@ Phase 1 rough mixing inherits the 164/303 (resp. 207/389) operator bound from Ar
 
 | File | Size (bytes) | MD5 |
 |---|---:|---|
-| `paper/Artigo3_Rough_Expander_Commutative_Cycles_Antithetic_Sieve.pdf` | 509,789 | `28A2F990A17CFD0DC534E63F48E67588` |
-| `paper/Artigo3_Rough_Expander_Commutative_Cycles_Antithetic_Sieve.tex` | 28,277 | `041BF9FA8431290616B604CF2F9A9D67` |
+| `paper/Artigo3_Rough_Expander_Commutative_Cycles_Antithetic_Sieve.pdf` | 514,267 | `9CEAC0F0A1405A6A2CBE5413836E4EB5` |
+| `paper/Artigo3_Rough_Expander_Commutative_Cycles_Antithetic_Sieve.tex` | 28,609 | `CBA060F2F18181916F4237327D5311AD` |
 | `scripts/verify_artigo3_phases12.py` | 13,624 | `B298BB78B7F582869A938D80A091E8F9` |
 
 ## Reproducing Verification & PDF

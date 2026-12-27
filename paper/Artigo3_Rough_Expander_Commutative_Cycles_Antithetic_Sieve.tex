@@ -191,7 +191,7 @@ where $\widetilde{c}_m := \lambda^{(1)}_{d_1} c_p / \sqrt{d_1}$ if $m = d_1 p$ (
 \|\widetilde{c}\|_2^2 \;=\; \sum_{d_1 \sim D_1}\sum_{p \sim P} \frac{|\lambda^{(1)}_{d_1}|^2 |c_p|^2}{d_1}
 \;\le\; \Bigl(\sum_{d_1 \sim D_1}\frac{1}{d_1}\Bigr)\|c\|_2^2 \;\ll\; \|c\|_2^2,
 \]
-and identically $\|\widetilde{d}\|_2 \ll \|d\|_2$. Since $M', N' \le 2 D z = 2 X^{\theta + \delta_0}$ with $\theta + \delta_0 < \frac{164}{303}$, applying the exact Vaaler + Mellin + double-large-sieve proof of~\cite[Theorem~1.2]{Arzeno2026b} (with $X^{\theta + \delta_0}$ in place of $X^\theta$, noting that~\cite[Theorem~1.1]{Arzeno2026dls} applies to arbitrary sequences $\alpha_m, \beta_{n'}$ supported on $(m, n') = 1$) bounds this box by $\ll_{h,\theta,\delta_0,\varepsilon} X^{-\frac{164 - 303(\theta + \delta_0)}{328} + \varepsilon}\|c\|_2\|d\|_2$. Summing over $O((\log X)^4)$ dyadic boxes proves~\eqref{eq:rough_op}.
+and identically $\|\widetilde{d}\|_2 \ll \|d\|_2$. Since $\min(M', N') > \sqrt{2X}$ and $\max(M', N') \le 2 D z = 2 X^{\theta + \delta_0}$ with $\theta + \delta_0 < \frac{164}{303}$, the amplifier condition $L_{\mathrm{amp}} = \max(M', N')^{25/164} \le \min(M', N')^{1/4}$ holds strictly ($\frac{25}{303} < \frac{1}{8}$), so applying the Vaaler + Mellin + monotonicity argument of~\cite[Theorem~1.2]{Arzeno2026b} (using~\cite[(3.1) and Section~4.1]{Arzeno2026dls} on arbitrary sequences $\widetilde{c}_m, \widetilde{d}_{n'}$ supported on $(m, n') = 1$ with $X^{\theta + \delta_0}$ in place of $X^\theta$) bounds this box by $\ll_{h,\theta,\delta_0,\varepsilon} X^{-\frac{164 - 303(\theta + \delta_0)}{328} + \varepsilon}\|c\|_2\|d\|_2$. Summing over $O((\log X)^4)$ dyadic boxes proves~\eqref{eq:rough_op}.
 
 For Corollary~\ref{cor:rough_eml}, let $\lambda^\pm_d$ be the fundamental-lemma upper and lower sieve weights of level $D = X^{\delta_0}$ for primes $\ell \le y$, $\ell \nmid h$~\cite[Theorem~6.9]{FriedlanderIwaniec2010}, so $|\lambda^\pm_d| \le 1$ and $w^-(m) \le \mathbf{1}_{P^-(m, \nmid h) > y} \le w^+(m)$ where $w^\pm(m) := \sum_{d \mid m,\, d \le D} \lambda^\pm_d$. Using the pointwise inequalities
 \[
@@ -248,13 +248,13 @@ All new theorems were verified numerically by \texttt{verify\_artigo3\_phases12.
 \begin{thebibliography}{10}
 
 \bibitem{Arzeno2026a}
-L.~Arzeno, \emph{Spectral Decomposition, Cross-Arm Coupling, and Precision Trace Divergence of the Two-Arm Tur\'an--Kubilius Matrix for $n(n+h)$}, preprint (2026).
+L.~Arzeno, \emph{Spectral Decomposition, Cross-Arm Coupling, and Precision Trace Divergence of the Two-Arm Tur\'an--Kubilius Matrix for $n(n+h)$}, Zenodo preprint, \texttt{doi:10.5281/zenodo.25643569} (December 2026).
 
 \bibitem{Arzeno2026b}
-L.~Arzeno, \emph{Mellin Phase Separation Beyond $\theta = 164/303$, Second Moment up to $\theta = 4/7$, Commutative Affine-Lattice 4-Cycles, and Fourth-Moment Reduction for the Two-Arm Tur\'an--Kubilius Matrix}, preprint (2026).
+L.~Arzeno, \emph{Mellin Phase Separation up to $\theta = 164/303$, Second Moment up to $\theta = 4/7$, Commutative Affine-Lattice 4-Cycles, and Fourth-Moment Reduction for the Two-Arm Tur\'an--Kubilius Matrix}, Zenodo preprint, \texttt{doi:10.5281/zenodo.25663505} (December 2026).
 
 \bibitem{Arzeno2026dls}
-L.~Arzeno, \emph{A Double Spectral Large Sieve for Trilinear Kloosterman Fractions, Unbalanced Convolutions, and the Twisted Second Moment of $\zeta(\tfrac{1}{2}+it)$ up to $T^{164/303}$}, preprint (December 2026).
+L.~Arzeno, \emph{A Double Spectral Large Sieve for Trilinear Kloosterman Fractions, Unbalanced Convolutions, and the Twisted Second Moment of $\zeta(\tfrac{1}{2}+it)$ up to $T^{164/303}$}, Zenodo preprint, \texttt{doi:10.5281/zenodo.25537215} (December 2026).
 
 \bibitem{Arzeno2026rb}
 L.~Arzeno, \emph{Unconditional Bilinear Level of Distribution $x^{5/4}$ for Reducible Quadratics $n(n+h)$, Shifted Correlations of Smooth M\"obius and Fock-Space Weights, and Spectral--Fock Non-Vanishing Beyond $50.0518\%$}, preprint (December 2026).
